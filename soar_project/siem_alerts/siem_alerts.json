@@ -1,0 +1,1 @@
+{"alert_id": "ETHICAL-HACK-1779761882", "timestamp": "2026-05-26T02:18:02.186912Z", "name": "Exfiltraci\u00f3n Masiva (Host Server ERP)", "type": "DATA_EXFILTRATION", "source_ip": "10.0.5.15", "destination_ip": "199.199.199.199", "details": "Simulaci\u00f3n Acad\u00e9mica: Transferencia no autorizada detectada desde equipo HOST ERP.", "hostname": "SRV-ERP-01"}

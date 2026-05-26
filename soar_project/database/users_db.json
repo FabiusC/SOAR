@@ -1,0 +1,19 @@
+{
+    "users": [
+        {
+            "username": "j.doe",
+            "email": "j.doe@example.com",
+            "status": "active"
+        },
+        {
+            "username": "a.smith",
+            "email": "a.smith@example.com",
+            "status": "active"
+        },
+        {
+            "username": "test.user",
+            "email": "test.user@example.com",
+            "status": "active"
+        }
+    ]
+}

@@ -1,0 +1,333 @@
+--- REPORTE OFICIAL SOAR: TIEMPO DE RESPUESTA Y MITIGACIONES ---
+Generado Automáticamente: 2026-05-25 21:08:45
+======================================================================
+
+2026-05-25 20:19:35,388 - INFO - Iniciando el motor SOAR académico...
+2026-05-25 20:19:35,388 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:19:35,388 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:19:35,388 - INFO - AlertProcessor inicializado con los playbooks.
+2026-05-25 20:19:35,396 - ERROR - Error al decodificar la línea JSON: # Este archivo simula el log de alertas del SIEM.
+2026-05-25 20:19:35,396 - ERROR - Error al decodificar la línea JSON: # El motor SOAR lo monitorearÃ¡ en busca de nuevos eventos.
+2026-05-25 20:19:35,396 - ERROR - Error al decodificar la línea JSON: # Para probar, puedes aÃ±adir manualmente nuevos bloques JSON aquÃ­.
+2026-05-25 20:19:35,397 - ERROR - Error al decodificar la línea JSON: # Ejemplo de alerta de trÃ¡fico anÃ³malo:
+2026-05-25 20:19:35,397 - ERROR - Error al decodificar la línea JSON: # {
+2026-05-25 20:19:35,397 - ERROR - Error al decodificar la línea JSON: #     "alert_id": "RANSOM-001",
+2026-05-25 20:19:35,397 - ERROR - Error al decodificar la línea JSON: #     "timestamp": "2024-05-20T10:00:00Z",
+2026-05-25 20:19:35,397 - ERROR - Error al decodificar la línea JSON: #     "name": "TrÃ¡fico AnÃ³malo Detectado (Posible Ransomware)",
+2026-05-25 20:19:35,397 - ERROR - Error al decodificar la línea JSON: #     "type": "ANOMALOUS_TRAFFIC",
+2026-05-25 20:19:35,397 - ERROR - Error al decodificar la línea JSON: #     "source_ip": "192.168.1.101",
+2026-05-25 20:19:35,397 - ERROR - Error al decodificar la línea JSON: #     "destination_ip": "104.21.23.34",
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: #     "details": "Se ha detectado un patrÃ³n de trÃ¡fico saliente inusual desde el equipo 192.168.1.101 hacia una IP externa conocida por distribuir malware."
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: #
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: #
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: # Ejemplo de alerta de exfiltraciÃ³n de datos:
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: # {
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: #     "alert_id": "DATA-EXFIL-002",
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: #     "timestamp": "2024-05-20T11:30:00Z",
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: #     "name": "ExfiltraciÃ³n de Datos desde Servidor ERP",
+2026-05-25 20:19:35,398 - ERROR - Error al decodificar la línea JSON: #     "type": "DATA_EXFILTRATION",
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: #     "source_ip": "10.0.5.15",
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: #     "destination_ip": "203.0.113.45",
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: #     "details": "Transferencia no autorizada de 2.5 GB de datos desde el servidor ERP (10.0.5.15) a una IP externa.",
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: #     "hostname": "SRV-ERP-01"
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: #
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: #
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: # Ejemplo de alerta de acceso no autorizado:
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: # {
+2026-05-25 20:19:35,399 - ERROR - Error al decodificar la línea JSON: #     "alert_id": "AUTH-FAIL-003",
+2026-05-25 20:19:35,400 - ERROR - Error al decodificar la línea JSON: #     "timestamp": "2024-05-20T12:00:00Z",
+2026-05-25 20:19:35,400 - ERROR - Error al decodificar la línea JSON: #     "name": "MÃºltiples Intentos de Login Fallidos seguidos de Ã‰xito",
+2026-05-25 20:19:35,400 - ERROR - Error al decodificar la línea JSON: #     "type": "UNAUTHORIZED_ACCESS",
+2026-05-25 20:19:35,400 - ERROR - Error al decodificar la línea JSON: #     "source_ip": "81.34.112.99",
+2026-05-25 20:19:35,400 - ERROR - Error al decodificar la línea JSON: #     "username": "j.doe",
+2026-05-25 20:19:35,400 - ERROR - Error al decodificar la línea JSON: #     "details": "La cuenta 'j.doe' registrÃ³ 25 intentos de login fallidos desde la IP 81.34.112.99, seguido de un acceso exitoso."
+2026-05-25 20:19:35,400 - ERROR - Error al decodificar la línea JSON: #
+2026-05-25 20:19:35,400 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:19:35,401 - INFO - Monitoreando el archivo: d:\Usuarios\fabio\OneDrive\Documents\Programas\Python\SOAR\soar_project\siem_alerts\siem_alerts.json
+2026-05-25 20:19:57,034 - INFO - Iniciando el motor SOAR académico...
+2026-05-25 20:19:57,034 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:19:57,034 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:19:57,034 - INFO - AlertProcessor inicializado con los playbooks.
+2026-05-25 20:19:57,035 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:19:57,035 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:19:57,035 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:19:57,036 - INFO - Monitoreando el archivo: d:\Usuarios\fabio\OneDrive\Documents\Programas\Python\SOAR\soar_project\siem_alerts\siem_alerts.json
+2026-05-25 20:21:14,563 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 20:21:14,574 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 20:21:19,197 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 20:21:19,207 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 20:21:19,621 - INFO - Iniciando el motor SOAR académico...
+2026-05-25 20:21:19,621 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:21:19,622 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:21:19,622 - INFO - AlertProcessor inicializado con los playbooks.
+2026-05-25 20:21:19,622 - ERROR - Error al decodificar la línea JSON: {
+2026-05-25 20:21:19,622 - ERROR - Error al decodificar la línea JSON:     "alert_id": "RANSOM-001",
+2026-05-25 20:21:19,622 - ERROR - Error al decodificar la línea JSON:     "timestamp": "2024-05-25T20:30:00Z",
+2026-05-25 20:21:19,622 - ERROR - Error al decodificar la línea JSON:     "name": "TrÃ¡fico AnÃ³malo Detectado (Posible Ransomware)",
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "type": "ANOMALOUS_TRAFFIC",
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "source_ip": "91.198.174.192",
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "destination_ip": "10.0.0.5",
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "details": "Se ha detectado un patrÃ³n de trÃ¡fico saliente inusual desde el equipo 10.0.0.5 hacia una IP externa (91.198.174.192) conocida por distribuir malware."
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON: {
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "alert_id": "AUTH-FAIL-003",
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "timestamp": "2024-05-25T20:31:00Z",
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "name": "MÃºltiples Intentos de Login Fallidos seguidos de Ã‰xito",
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "type": "UNAUTHORIZED_ACCESS",
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "source_ip": "81.34.112.99",
+2026-05-25 20:21:19,623 - ERROR - Error al decodificar la línea JSON:     "username": "j.doe",
+2026-05-25 20:21:19,625 - ERROR - Error al decodificar la línea JSON:     "details": "La cuenta 'j.doe' registrÃ³ 25 intentos de login fallidos desde la IP 81.34.112.99, seguido de un acceso exitoso."
+2026-05-25 20:21:19,625 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:21:19,625 - ERROR - Error al decodificar la línea JSON: {
+2026-05-25 20:21:19,625 - ERROR - Error al decodificar la línea JSON:     "alert_id": "DATA-EXFIL-002",
+2026-05-25 20:21:19,625 - ERROR - Error al decodificar la línea JSON:     "timestamp": "2024-05-25T20:32:00Z",
+2026-05-25 20:21:19,625 - ERROR - Error al decodificar la línea JSON:     "name": "ExfiltraciÃ³n de Datos desde Servidor ERP",
+2026-05-25 20:21:19,625 - ERROR - Error al decodificar la línea JSON:     "type": "DATA_EXFILTRATION",
+2026-05-25 20:21:19,625 - ERROR - Error al decodificar la línea JSON:     "source_ip": "10.0.5.15",
+2026-05-25 20:21:19,626 - ERROR - Error al decodificar la línea JSON:     "destination_ip": "203.0.113.45",
+2026-05-25 20:21:19,626 - ERROR - Error al decodificar la línea JSON:     "details": "Transferencia no autorizada de 2.5 GB de datos desde el servidor ERP (10.0.5.15) a una IP externa.",
+2026-05-25 20:21:19,626 - ERROR - Error al decodificar la línea JSON:     "hostname": "SRV-ERP-01"
+2026-05-25 20:21:19,626 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:21:19,626 - INFO - Monitoreando el archivo: d:\Usuarios\fabio\OneDrive\Documents\Programas\Python\SOAR\soar_project\siem_alerts\siem_alerts.json
+2026-05-25 20:23:44,531 - INFO - Iniciando el motor SOAR académico...
+2026-05-25 20:23:44,532 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:23:44,532 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:23:44,532 - INFO - AlertProcessor inicializado con los playbooks.
+2026-05-25 20:23:44,532 - ERROR - Error al decodificar la línea JSON: {
+2026-05-25 20:23:44,532 - ERROR - Error al decodificar la línea JSON:     "alert_id": "RANSOM-001",
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON:     "timestamp": "2024-05-25T20:30:00Z",
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON:     "name": "TrÃ¡fico AnÃ³malo Detectado (Posible Ransomware)",
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON:     "type": "ANOMALOUS_TRAFFIC",
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON:     "source_ip": "91.198.174.192",
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON:     "destination_ip": "10.0.0.5",
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON:     "details": "Se ha detectado un patrÃ³n de trÃ¡fico saliente inusual desde el equipo 10.0.0.5 hacia una IP externa (91.198.174.192) conocida por distribuir malware."
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON: {
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON:     "alert_id": "AUTH-FAIL-003",
+2026-05-25 20:23:44,533 - ERROR - Error al decodificar la línea JSON:     "timestamp": "2024-05-25T20:31:00Z",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "name": "MÃºltiples Intentos de Login Fallidos seguidos de Ã‰xito",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "type": "UNAUTHORIZED_ACCESS",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "source_ip": "81.34.112.99",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "username": "j.doe",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "details": "La cuenta 'j.doe' registrÃ³ 25 intentos de login fallidos desde la IP 81.34.112.99, seguido de un acceso exitoso."
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON: {
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "alert_id": "DATA-EXFIL-002",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "timestamp": "2024-05-25T20:32:00Z",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "name": "ExfiltraciÃ³n de Datos desde Servidor ERP",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "type": "DATA_EXFILTRATION",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "source_ip": "10.0.5.15",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "destination_ip": "203.0.113.45",
+2026-05-25 20:23:44,534 - ERROR - Error al decodificar la línea JSON:     "details": "Transferencia no autorizada de 2.5 GB de datos desde el servidor ERP (10.0.5.15) a una IP externa.",
+2026-05-25 20:23:44,535 - ERROR - Error al decodificar la línea JSON:     "hostname": "SRV-ERP-01"
+2026-05-25 20:23:44,535 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:23:44,535 - INFO - Monitoreando el archivo: d:\Usuarios\fabio\OneDrive\Documents\Programas\Python\SOAR\soar_project\siem_alerts\siem_alerts.json
+2026-05-25 20:24:47,336 - INFO - Iniciando el motor SOAR académico...
+2026-05-25 20:24:47,337 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:24:47,337 - WARNING - La API Key de VirusTotal no está configurada en 'core/config.py'. El servicio OSINT no funcionará.
+2026-05-25 20:24:47,337 - INFO - AlertProcessor inicializado con los playbooks.
+2026-05-25 20:24:47,337 - ERROR - Error al decodificar la línea JSON: {
+2026-05-25 20:24:47,337 - ERROR - Error al decodificar la línea JSON:     "alert_id": "RANSOM-001",
+2026-05-25 20:24:47,337 - ERROR - Error al decodificar la línea JSON:     "timestamp": "2024-05-25T20:30:00Z",
+2026-05-25 20:24:47,338 - ERROR - Error al decodificar la línea JSON:     "name": "TrÃ¡fico AnÃ³malo Detectado (Posible Ransomware)",
+2026-05-25 20:24:47,338 - ERROR - Error al decodificar la línea JSON:     "type": "ANOMALOUS_TRAFFIC",
+2026-05-25 20:24:47,338 - ERROR - Error al decodificar la línea JSON:     "source_ip": "91.198.174.192",
+2026-05-25 20:24:47,338 - ERROR - Error al decodificar la línea JSON:     "destination_ip": "10.0.0.5",
+2026-05-25 20:24:47,338 - ERROR - Error al decodificar la línea JSON:     "details": "Se ha detectado un patrÃ³n de trÃ¡fico saliente inusual desde el equipo 10.0.0.5 hacia una IP externa (91.198.174.192) conocida por distribuir malware."
+2026-05-25 20:24:47,338 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:24:47,338 - ERROR - Error al decodificar la línea JSON: {
+2026-05-25 20:24:47,338 - ERROR - Error al decodificar la línea JSON:     "alert_id": "AUTH-FAIL-003",
+2026-05-25 20:24:47,338 - ERROR - Error al decodificar la línea JSON:     "timestamp": "2024-05-25T20:31:00Z",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "name": "MÃºltiples Intentos de Login Fallidos seguidos de Ã‰xito",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "type": "UNAUTHORIZED_ACCESS",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "source_ip": "81.34.112.99",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "username": "j.doe",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "details": "La cuenta 'j.doe' registrÃ³ 25 intentos de login fallidos desde la IP 81.34.112.99, seguido de un acceso exitoso."
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON: {
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "alert_id": "DATA-EXFIL-002",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "timestamp": "2024-05-25T20:32:00Z",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "name": "ExfiltraciÃ³n de Datos desde Servidor ERP",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "type": "DATA_EXFILTRATION",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "source_ip": "10.0.5.15",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "destination_ip": "203.0.113.45",
+2026-05-25 20:24:47,339 - ERROR - Error al decodificar la línea JSON:     "details": "Transferencia no autorizada de 2.5 GB de datos desde el servidor ERP (10.0.5.15) a una IP externa.",
+2026-05-25 20:24:47,341 - ERROR - Error al decodificar la línea JSON:     "hostname": "SRV-ERP-01"
+2026-05-25 20:24:47,341 - ERROR - Error al decodificar la línea JSON: }
+2026-05-25 20:24:47,341 - INFO - Monitoreando el archivo: d:\Usuarios\fabio\OneDrive\Documents\Programas\Python\SOAR\soar_project\siem_alerts\siem_alerts.json
+2026-05-25 20:32:44,127 - INFO - Deteniendo el motor SOAR...
+2026-05-25 20:32:44,127 - INFO - El motor SOAR se ha detenido.
+2026-05-25 20:32:58,834 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 20:32:58,834 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 20:33:13,309 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 20:33:56,030 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+================================================================================
+REPORTE DE INCIDENTE: RANSOM-001
+================================================================================
+Severidad: MEDIA
+Estado: cerrado
+Inicio: 2026-05-26T01:36:55.949678Z
+Fin: 2026-05-26T01:36:55.973241Z
+
+--- Detalles de la Alerta Original ---
+  alert_id: RANSOM-001
+  timestamp: 2024-05-25T20:35:00Z
+  name: TrÃƒÂ¡fico AnÃƒÂ³malo Detectado
+  type: ANOMALOUS_TRAFFIC
+  source_ip: 91.198.174.192
+  destination_ip: 10.0.0.5
+  details: Traffico saliente inusual.
+
+--- Línea de Tiempo de Acciones ---
+[2026-05-26T01:36:55.949678Z] [INFO] Inicio de gestión de incidente para la alerta RANSOM-001.
+[2026-05-26T01:36:55.949678Z] [INFO] Ejecutando playbook de Ransomware/Tráfico Anómalo.
+[2026-05-26T01:36:55.949678Z] [INFO] IP de origen identificada: 91.198.174.192.
+[2026-05-26T01:36:55.949678Z] [INFO] Consultando reputación de la IP 91.198.174.192 en VirusTotal.
+[2026-05-26T01:36:55.949678Z] [WARN] La IP 91.198.174.192 es considerada maliciosa. Procediendo a aislar el host. Detalles: https://www.virustotal.com/api/v3/ip_addresses/91.198.174.192
+[2026-05-26T01:36:55.973241Z] [ACTION] SIMULACIÓN: Aislamiento de red para la IP 91.198.174.192. Comando para Windows Defender Firewall: netsh advfirewall firewall add rule name="Block-SOAR-91.198.174.192" dir=in action=block remoteip=91.198.174.192
+[2026-05-26T01:36:55.973241Z] [INFO] Fin de la gestión del incidente.
+================================================================================
+
+================================================================================
+REPORTE DE INCIDENTE: ETHICAL-HACK-1779759236
+================================================================================
+Severidad: ALTA
+Estado: cerrado
+Inicio: 2026-05-26T01:36:55.974247Z
+Fin: 2026-05-26T01:36:55.974247Z
+
+--- Detalles de la Alerta Original ---
+  alert_id: ETHICAL-HACK-1779759236
+  timestamp: 2026-05-26T01:33:56.029171Z
+  name: Exfiltración Masiva (Host Server ERP)
+  type: DATA_EXFILTRATION
+  source_ip: 10.0.5.15
+  destination_ip: 199.199.199.199
+  details: Simulación Académica: Transferencia no autorizada detectada desde equipo HOST ERP.
+  hostname: SRV-ERP-01
+
+--- Línea de Tiempo de Acciones ---
+[2026-05-26T01:36:55.974247Z] [INFO] Inicio de gestión de incidente para la alerta ETHICAL-HACK-1779759236.
+[2026-05-26T01:36:55.974247Z] [INFO] Ejecutando playbook de Ransomware/Tráfico Anómalo.
+[2026-05-26T01:36:55.974247Z] [INFO] IP de origen identificada: 10.0.5.15.
+[2026-05-26T01:36:55.974247Z] [INFO] Consultando reputación de la IP 10.0.5.15 en VirusTotal.
+[2026-05-26T01:36:55.974247Z] [WARN] La IP 10.0.5.15 es considerada maliciosa. Procediendo a aislar el host. Detalles: https://www.virustotal.com/api/v3/ip_addresses/10.0.5.15
+[2026-05-26T01:36:55.974247Z] [ACTION] SIMULACIÓN: Aislamiento de red para la IP 10.0.5.15. Comando para Windows Defender Firewall: netsh advfirewall firewall add rule name="Block-SOAR-10.0.5.15" dir=in action=block remoteip=10.0.5.15
+[2026-05-26T01:36:55.974247Z] [INFO] Fin de la gestión del incidente.
+================================================================================
+
+2026-05-25 20:37:01,875 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 20:37:01,875 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+================================================================================
+REPORTE DE INCIDENTE: ETHICAL-HACK-1779759421
+================================================================================
+Severidad: ALTA
+Estado: cerrado
+Inicio: 2026-05-26T01:37:01.990470Z
+Fin: 2026-05-26T01:37:01.991740Z
+
+--- Detalles de la Alerta Original ---
+  alert_id: ETHICAL-HACK-1779759421
+  timestamp: 2026-05-26T01:37:01.874695Z
+  name: Exfiltración Masiva (Host Server ERP)
+  type: DATA_EXFILTRATION
+  source_ip: 10.0.5.15
+  destination_ip: 199.199.199.199
+  details: Simulación Académica: Transferencia no autorizada detectada desde equipo HOST ERP.
+  hostname: SRV-ERP-01
+
+--- Línea de Tiempo de Acciones ---
+[2026-05-26T01:37:01.990470Z] [INFO] Inicio de gestión de incidente para la alerta ETHICAL-HACK-1779759421.
+[2026-05-26T01:37:01.990470Z] [INFO] Ejecutando playbook de Ransomware/Tráfico Anómalo.
+[2026-05-26T01:37:01.990470Z] [INFO] IP de origen identificada: 10.0.5.15.
+[2026-05-26T01:37:01.990470Z] [INFO] Consultando reputación de la IP 10.0.5.15 en VirusTotal.
+[2026-05-26T01:37:01.991740Z] [WARN] La IP 10.0.5.15 es considerada maliciosa. Procediendo a aislar el host. Detalles: https://www.virustotal.com/api/v3/ip_addresses/10.0.5.15
+[2026-05-26T01:37:01.991740Z] [ACTION] SIMULACIÓN: Aislamiento de red para la IP 10.0.5.15. Comando para Windows Defender Firewall: netsh advfirewall firewall add rule name="Block-SOAR-10.0.5.15" dir=in action=block remoteip=10.0.5.15
+[2026-05-26T01:37:01.991740Z] [INFO] Fin de la gestión del incidente.
+================================================================================
+
+================================================================================
+REPORTE DE INCIDENTE: RANSOM-001
+================================================================================
+Severidad: MEDIA
+Estado: cerrado
+Inicio: 2026-05-26T02:07:19.049763Z
+Fin: 2026-05-26T02:07:19.071783Z
+
+--- Detalles de la Alerta Original ---
+  alert_id: RANSOM-001
+  timestamp: 2024-05-25T20:35:00Z
+  name: TrÃƒÂ¡fico AnÃƒÂ³malo Detectado
+  type: ANOMALOUS_TRAFFIC
+  source_ip: 91.198.174.192
+  destination_ip: 10.0.0.5
+  details: Traffico saliente inusual.
+
+--- Línea de Tiempo de Acciones ---
+[2026-05-26T02:07:19.049763Z] [INFO] Inicio de gestión de incidente para la alerta RANSOM-001.
+[2026-05-26T02:07:19.050751Z] [INFO] Ejecutando playbook de Ransomware/Tráfico Anómalo.
+[2026-05-26T02:07:19.050751Z] [INFO] IP de origen identificada: 91.198.174.192.
+[2026-05-26T02:07:19.050751Z] [INFO] Consultando reputación de la IP 91.198.174.192 en VirusTotal.
+[2026-05-26T02:07:19.050751Z] [WARN] La IP 91.198.174.192 es considerada maliciosa. Procediendo a aislar el host. Detalles: https://www.virustotal.com/api/v3/ip_addresses/91.198.174.192
+[2026-05-26T02:07:19.071783Z] [ACTION] SIMULACIÓN: Aislamiento de red para la IP 91.198.174.192. Comando para Windows Defender Firewall: netsh advfirewall firewall add rule name="Block-SOAR-91.198.174.192" dir=in action=block remoteip=91.198.174.192
+[2026-05-26T02:07:19.071783Z] [INFO] Fin de la gestión del incidente.
+================================================================================
+
+================================================================================
+REPORTE DE INCIDENTE: ETHICAL-HACK-1779759236
+================================================================================
+Severidad: ALTA
+Estado: cerrado
+Inicio: 2026-05-26T02:07:19.073190Z
+Fin: 2026-05-26T02:07:19.073190Z
+
+--- Detalles de la Alerta Original ---
+  alert_id: ETHICAL-HACK-1779759236
+  timestamp: 2026-05-26T01:33:56.029171Z
+  name: Exfiltración Masiva (Host Server ERP)
+  type: DATA_EXFILTRATION
+  source_ip: 10.0.5.15
+  destination_ip: 199.199.199.199
+  details: Simulación Académica: Transferencia no autorizada detectada desde equipo HOST ERP.
+  hostname: SRV-ERP-01
+
+--- Línea de Tiempo de Acciones ---
+[2026-05-26T02:07:19.073190Z] [INFO] Inicio de gestión de incidente para la alerta ETHICAL-HACK-1779759236.
+[2026-05-26T02:07:19.073190Z] [INFO] Ejecutando playbook de Ransomware/Tráfico Anómalo.
+[2026-05-26T02:07:19.073190Z] [INFO] IP de origen identificada: 10.0.5.15.
+[2026-05-26T02:07:19.073190Z] [INFO] Consultando reputación de la IP 10.0.5.15 en VirusTotal.
+[2026-05-26T02:07:19.073190Z] [WARN] La IP 10.0.5.15 es considerada maliciosa. Procediendo a aislar el host. Detalles: https://www.virustotal.com/api/v3/ip_addresses/10.0.5.15
+[2026-05-26T02:07:19.073190Z] [ACTION] SIMULACIÓN: Aislamiento de red para la IP 10.0.5.15. Comando para Windows Defender Firewall: netsh advfirewall firewall add rule name="Block-SOAR-10.0.5.15" dir=in action=block remoteip=10.0.5.15
+[2026-05-26T02:07:19.073190Z] [INFO] Fin de la gestión del incidente.
+================================================================================
+
+================================================================================
+REPORTE DE INCIDENTE: ETHICAL-HACK-1779759421
+================================================================================
+Severidad: ALTA
+Estado: cerrado
+Inicio: 2026-05-26T02:07:19.074693Z
+Fin: 2026-05-26T02:07:19.074693Z
+
+--- Detalles de la Alerta Original ---
+  alert_id: ETHICAL-HACK-1779759421
+  timestamp: 2026-05-26T01:37:01.874695Z
+  name: Exfiltración Masiva (Host Server ERP)
+  type: DATA_EXFILTRATION
+  source_ip: 10.0.5.15
+  destination_ip: 199.199.199.199
+  details: Simulación Académica: Transferencia no autorizada detectada desde equipo HOST ERP.
+  hostname: SRV-ERP-01
+
+--- Línea de Tiempo de Acciones ---
+[2026-05-26T02:07:19.074693Z] [INFO] Inicio de gestión de incidente para la alerta ETHICAL-HACK-1779759421.
+[2026-05-26T02:07:19.074693Z] [INFO] Ejecutando playbook de Ransomware/Tráfico Anómalo.
+[2026-05-26T02:07:19.074693Z] [INFO] IP de origen identificada: 10.0.5.15.
+[2026-05-26T02:07:19.074693Z] [INFO] Consultando reputación de la IP 10.0.5.15 en VirusTotal.
+[2026-05-26T02:07:19.074693Z] [WARN] La IP 10.0.5.15 es considerada maliciosa. Procediendo a aislar el host. Detalles: https://www.virustotal.com/api/v3/ip_addresses/10.0.5.15
+[2026-05-26T02:07:19.074693Z] [ACTION] SIMULACIÓN: Aislamiento de red para la IP 10.0.5.15. Comando para Windows Defender Firewall: netsh advfirewall firewall add rule name="Block-SOAR-10.0.5.15" dir=in action=block remoteip=10.0.5.15
+[2026-05-26T02:07:19.074693Z] [INFO] Fin de la gestión del incidente.
+================================================================================
+

@@ -1,0 +1,31 @@
+2026-05-25 21:17:57,275 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 21:18:02,187 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+2026-05-25 21:18:02,187 - INFO - Se detectó una modificación en el archivo de alertas del SIEM.
+================================================================================
+REPORTE DE INCIDENTE: ETHICAL-HACK-1779761882
+================================================================================
+Severidad: ALTA
+Estado: cerrado
+Inicio: 2026-05-26T02:18:02.292804Z
+Fin: 2026-05-26T02:18:02.316365Z
+
+--- Detalles de la Alerta Original ---
+  alert_id: ETHICAL-HACK-1779761882
+  timestamp: 2026-05-26T02:18:02.186912Z
+  name: Exfiltración Masiva (Host Server ERP)
+  type: DATA_EXFILTRATION
+  source_ip: 10.0.5.15
+  destination_ip: 199.199.199.199
+  details: Simulación Académica: Transferencia no autorizada detectada desde equipo HOST ERP.
+  hostname: SRV-ERP-01
+
+--- Línea de Tiempo de Acciones ---
+[2026-05-26T02:18:02.292804Z] [INFO] Inicio de gestión de incidente para la alerta ETHICAL-HACK-1779761882.
+[2026-05-26T02:18:02.292804Z] [INFO] Ejecutando playbook de Ransomware/Tráfico Anómalo.
+[2026-05-26T02:18:02.292804Z] [INFO] IP de origen identificada: 10.0.5.15.
+[2026-05-26T02:18:02.292804Z] [INFO] Consultando reputación de la IP 10.0.5.15 en VirusTotal.
+[2026-05-26T02:18:02.292804Z] [WARN] La IP 10.0.5.15 es considerada maliciosa. Procediendo a aislar el host. Detalles: https://www.virustotal.com/api/v3/ip_addresses/10.0.5.15
+[2026-05-26T02:18:02.315367Z] [ACTION] SIMULACIÓN: Aislamiento de red para la IP 10.0.5.15. Comando para Windows Defender Firewall: netsh advfirewall firewall add rule name="Block-SOAR-10.0.5.15" dir=in action=block remoteip=10.0.5.15
+[2026-05-26T02:18:02.316365Z] [INFO] Fin de la gestión del incidente.
+================================================================================
+
